@@ -78,7 +78,7 @@ pip install tkinter pillow pycryptodome schedule requests
 ### Setup
 Clone the repository:
 
-git clone https://github.com/blazzingrocky/DocuVault-Secure-Desktop-File-Manager.git
+git clone https://github.com/souhardya2023/DocuVault.git
 cd docuvault
 
 ### Run the application:
